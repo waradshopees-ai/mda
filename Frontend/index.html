@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 80px;">
+
+    <h2>Student Login Form (Frontend)</h2>
+
+    <form action="/login" method="POST">
+        <input type="text" name="username" placeholder="Enter Username" required><br><br>
+        <input type="password" name="password" placeholder="Enter Password" required><br><br>
+        <button type="submit">Save to MongoDB</button>
+    </form>
+
+    {% if msg %}
+        <h3 style="color: green;">{{ msg }}</h3>
+    {% endif %}
+    {% if error %}
+        <h3 style="color: red;">{{ error }}</h3>
+    {% endif %}
+
+</body>
+</html>
